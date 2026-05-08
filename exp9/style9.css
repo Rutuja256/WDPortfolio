@@ -1,0 +1,53 @@
+*{
+    background-color: rgb(216, 234, 234);
+    width: auto;
+
+}
+h2{
+    color: rgb(2, 2, 10);
+    text-align: center;
+}
+form{
+    margin: auto;
+    width: 400px;
+}
+fieldset{
+    width: 500px;
+    background-color: rgb(72, 153, 153);
+    /* margin-left: 500px; */
+}
+input{
+    padding: 5px;
+    margin: 5px;
+    
+}
+.localinfo{
+    /* margin-left: 500px; */
+}
+.address{
+    margin-bottom: 40px;
+}
+button{
+    background-color: rgb(8, 66, 35);
+}
+label{
+    display: inline-block;
+    width: 120px;
+}
+input,select,textarea{
+    margin: 8px 0;
+    padding: 6px;
+}
+
+button {
+    background-color: #1f75c1;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1565C0;
+}
